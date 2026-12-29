@@ -643,7 +643,7 @@ Developer / CI runner
          | all package requests
          v
 +------------------+
-| Private Proxy    |  Artifactory, AWS CodeArtifact, Nexus
+| Private Proxy    |  Artifactory, AWS CodeArtifact, Nexus, Depot Packages
 | - allow-list     |  - cache approved packages
 | - audit log      |  - block unapproved names/scopes
 | - CVE scan       |  - scan packages on first fetch
